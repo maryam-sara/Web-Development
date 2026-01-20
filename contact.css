@@ -1,0 +1,132 @@
+.shose{
+    width: 23%;
+    height: 70vh;
+    background-color: rgb(177, 187, 187);
+
+
+}
+.shose h1{
+    text-align: center;
+}
+.shose p{
+    text-align: justify;
+}
+.shose img{
+    width: 100%;
+    height: 40%;
+}
+.shose button{
+    width: 50%;
+    height: 12%;
+    
+}
+
+.shose2{
+    width: 23%;
+    height: 30%;
+    background-color: rgb(177, 187, 187);
+}
+.shose2 h1{
+    text-align: center;
+}
+.shose2 p{
+    text-align: justify;
+}
+.shose2 img{
+    width: 100%;
+    height: 40%;
+}
+.shose2 button{
+    width: 50%;
+    height: 12%;
+    
+}
+.shose3{
+    width: 23%;
+    height: 30%;
+    background-color: rgb(177, 187, 187);
+   
+}
+.shose3 h1{
+    text-align: center;
+}
+.shose3 p{
+    text-align: justify;
+}
+.shose3 img{
+    width: 100%;
+    height: 40%;
+}
+.shose3 button{
+    width: 50%;
+    height: 12%;
+    
+}
+.shose4{
+    width: 23%;
+    height: 30%;
+    background-color: rgb(177, 187, 187);
+    
+}
+.shose4 h1{
+    text-align: center;
+}
+.shose4 p{
+    text-align: justify;
+}
+.shose4 img{
+    width: 100%;
+    height: 40%;
+}
+.shose4 button{
+    width: 50%;
+    height: 12%;
+    
+}
+.shose5{
+    width: 23%;
+    height: 30%;
+    background-color: rgb(177, 187, 187);
+   
+}
+.shose5 h1{
+    text-align: center;
+}
+.shose5 p{
+    text-align: justify;
+}
+.shose5 img{
+    width: 100%;
+    height: 40%;
+}
+.shose5 button{
+    width: 50%;
+    height: 12%;
+    
+}
+.shose6{
+    width: 23%;
+    height: 30%;
+    background-color: rgb(177, 187, 187);
+ 
+}
+.shose6 h1{
+    text-align: center;
+}
+.shose6 p{
+    text-align: justify;
+}
+.shose6 img{
+    width: 100%;
+    height: 40%;
+}
+.shose6 button{
+    width: 50%;
+    height: 12%;
+    
+}
+.main{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}

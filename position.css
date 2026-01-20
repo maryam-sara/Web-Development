@@ -1,0 +1,45 @@
+
+.main{
+    width: 550px;
+    height: 350px;
+    border: 2px solid;
+    margin: 20vh;
+   
+}
+.main img{
+    width: 550px;
+    height: 350px;
+    filter: blur(30px);
+    
+}
+.sub img{
+    width: 100px;
+    height: 100px;
+    position: relative;
+    bottom: 475px;
+    margin-left: 135px;
+}
+.main h3{
+    position: relative;
+    bottom: 340px;
+    margin-left: 170px;
+
+}
+.hr h4{
+       position: relative;
+    bottom: 335px;
+    margin-left: 170px;
+    display:flex;
+    justify-content: space-between;
+}
+
+
+
+.main1{
+    width: 550px;
+    height: 350px;
+    border: 2px solid;
+    margin: 20vh;
+    
+   
+}

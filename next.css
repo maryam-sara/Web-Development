@@ -1,0 +1,148 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+.main{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(116, 121, 114);
+   
+}
+.head h1{
+    text-align: center;
+    width: 100%;
+    height: 15vh;
+    background-color: rgb(94, 87, 102);
+    position: fixed;
+    
+}
+.head h2{
+    text-align: center;
+    width: 100%;
+    height: 50px;
+    background-color: rgb(190, 154, 154);
+    position: relative;
+    top:100px ;
+    position: fixed;
+    
+}
+.int{
+    width: 100%;
+    height: 50vh;
+    display:inline-flex;
+    justify-content: space-evenly;
+    margin-top: 12%;
+}
+.sub{
+    width: 45%;
+    height: 80vh;
+    background-color: beige;
+    margin-top: 30px;
+    border-top-left-radius: 50% ;
+     border-bottom-right-radius: 50% ;
+}
+.sub h1{
+    margin-left: 200px;
+    margin-top: 80px;
+}
+.sub h2{
+      margin-left: 110px;
+    margin-top: 80px;
+}
+.sup{
+    width: 45%;
+    height: 80vh;
+    background-color: beige;
+    margin: 30px;
+     border-top-left-radius: 50% ;
+     border-bottom-right-radius: 50% ;
+}
+.sup h1{
+    margin-left: 200px;
+    margin-top: 80px;
+}
+.sup h2{
+      margin-left: 110px;
+    margin-top: 80px;
+}
+.int1{
+    width: 100%;
+    height: 50vh;
+    display:inline-flex;
+    justify-content: space-evenly;
+     border-top-left-radius: 50% ;
+     border-bottom-right-radius: 50% ;
+       margin-top: 20%;
+}
+.sub1{
+    width: 45%;
+    height: 80vh;
+    background-color: beige;
+    margin-top: 30px;
+     border-top-left-radius: 50% ;
+     border-bottom-right-radius: 50% ;
+}
+.sub1 h1{
+    margin-left: 200px;
+    margin-top: 80px;
+}
+.sub1 h2{
+      margin-left: 110px;
+    margin-top: 80px;
+}
+.sup1{
+    width: 45%;
+    height: 80vh;
+    background-color: beige;
+    margin: 30px;
+     border-top-left-radius: 50% ;
+     border-bottom-right-radius: 50% ;
+}
+.int2{
+    width: 100%;
+    height: 50vh;
+    display:inline-flex;
+    justify-content: space-evenly;
+      margin-top: 20%;
+}
+.sub2{
+    width: 45%;
+    height: 80vh;
+    background-color: beige;
+    margin-top: 30px;
+    border-top-left-radius: 50% ;
+     border-bottom-right-radius: 50% ;
+}
+.sup2{
+    width: 45%;
+    height: 80vh;
+    background-color: beige;
+    margin: 30px;
+     border-top-left-radius: 50% ;
+     border-bottom-right-radius: 50% ;
+}
+.int3{
+    width: 100%;
+    height: 50vh;
+    display:inline-flex;
+    justify-content: space-evenly;
+     border-top-left-radius: 50% ;
+     border-bottom-right-radius: 50% ;
+       margin-top: 6%;
+}
+.sub3{
+    width: 45%;
+    height: 80vh;
+    background-color: beige;
+    margin-top: 30px;
+     border-top-left-radius: 50% ;
+     border-bottom-right-radius: 50% ;
+}
+.sup3{
+    width: 45%;
+    height: 80vh;
+    background-color: beige;
+    margin: 30px;
+     border-top-left-radius: 50% ;
+     border-bottom-right-radius: 50% ;
+}

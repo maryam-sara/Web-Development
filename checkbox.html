@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <input type="checkbox">
+    <div class="main">
+        <ul>
+        <li><a href="#">home</a></li><br>
+        <li><a href="./img/">content</a></li><br>
+        <li><a href="./combinator.html">about</a></li><br>
+        <li><a href="./nav.html">more</a></li><br>
+   </ul>
+       <div class="int">
+
+       </div>
+    </div>
+</body>
+<style>
+    .main{
+       border: 2px solid;
+        position: relative;
+        left: -100%;
+        transition: 3s;
+        width: 250px;
+        height: 250px;
+        background-color: azure;
+
+    }
+    input[type="checkbox"]:checked ~.main{
+        left: 0%;
+
+    }
+</style>
+</html>
