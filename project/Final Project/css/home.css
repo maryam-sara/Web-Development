@@ -1,0 +1,416 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.main{
+    width: 100%;
+ 
+}
+
+.sub{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+   margin: 10px;
+}
+
+.e{
+    color: orangered;
+}
+.subject{
+    width: 150px;
+    height: 50px;
+    background-color: antiquewhite;
+    text-align: center;
+   
+}
+.subject a{
+    text-decoration: none;
+}
+.subject:hover{
+    background-color: rgb(246, 194, 138);
+    color: aliceblue;
+}
+.but button{
+    width: 200px;
+    height: 40px;
+    background-color: rgb(235, 221, 221);
+    text-align: center;
+    border: none;
+    font-size: 18px;
+   margin-top: 10px;
+  
+}
+.but button:hover{
+    background: #977a7a;
+
+}
+.nav{
+    width: 100%;
+    height: 40%;
+ 
+}
+.but ul{
+    display: flex;
+    justify-content: space-around;
+}
+.but li{
+    list-style: none;
+    margin-top: 20px;
+    
+}
+.but a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+.but a:hover{
+    color: orangered;
+}
+.imd{
+    width: 100%;
+    height: 125vh;
+    background-image: url(./../../image/carousel-1.jpg) ;
+    background-size: 100% 110vh ;
+    background-repeat: no-repeat;
+    opacity: 1;
+    padding-top: 1px;
+}
+
+.imd h1{
+     font-size: 15px;
+      color: rgb(255, 210, 184);
+      font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+      margin-top: 200px;
+      margin-left: 300px;
+}
+.imd h3{
+    font-size: 30px;
+    color:  rgb(255, 210, 184);
+    font-size: 50px;
+    margin-top: 30px;
+   margin-left: 300px;
+     
+}
+.butt button{
+    width: 200px;
+    height: 40px;
+    background-color: rgb(220, 50, 50);
+    border-radius: 10px;
+    text-align: center;
+    border: none;
+    font-size: 15px;
+    margin-left: 280px;
+    margin-top: 60px;
+}
+.butt a{
+    color: aliceblue;
+    text-decoration: none;
+    font-weight: bold;
+}
+.sup{
+    width: 100%;
+    height: 100vh; 
+    display: flex;
+    justify-content: space-evenly;
+    
+
+}
+.sup1 img{
+    width: 80%;
+    height: 500px;
+   
+}
+.sup2{
+     width: 50%;
+    height: 500px;
+   
+}
+.sup2 h1{
+    font-size: 35px;
+    font-weight: bold;
+    text-align:start;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: orangered;
+}
+.sup2 h2{
+    font-size: 40px;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.sup2 p{
+    font-size: 20px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: justify;
+}
+.sup2 button{
+     width: 200px;
+    height: 40px;
+    background-color: rgb(220, 50, 50);
+    border-radius: 10px;
+    text-align: center;
+    border: none;
+    font-size: 15px;
+  
+}
+.sup2 a{
+    color: aliceblue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+
+    .cent{
+        width: 100%;
+        height: 100vh;
+       
+    }
+    .cent h2{
+       
+        text-align: center;
+        color: orangered;
+    }
+     .cent h1{
+        color: black;
+        font-size: 40px;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .cup1, .cup2{
+        width: 100%;
+        display: flex;
+        margin-top: 15px;
+        justify-content: space-between;
+        
+    }
+    .cup{
+        width: 23%;
+        height: 40vh;
+        transition: transform 0.1s ease;
+        box-shadow: 5px 5px 8px;
+        border-radius: 10px ;
+    }
+    .cup img{
+         width: 100%;
+        height: 40vh;
+        margin-top: 0px;
+        border-radius: 10px ;
+    }
+  
+.cup img:hover{
+     transform: scale(1.1)
+   
+}
+.pop{
+    width: 100%;
+    height: 100vh;
+}
+.pop h2{
+    text-align: center;
+    color: orangered;
+}
+.pop h1{
+    text-align: center;
+}
+.opp1, .opp2{
+        width: 100%;
+        height: 80vh;
+        display: flex;
+        margin-top: 15px;
+        justify-content: space-evenly;
+}
+.opp{
+    width: 30%;
+    height: 100%;
+    background-color: rgb(245, 239, 231);
+}
+.opp img{
+    width: 100%;
+    height: 40vh;
+}
+.as{
+    margin: 20px;
+}
+.as1{
+    margin-left: 320px;
+    position: relative;
+    top: -35px;
+}
+.as2{
+    text-align: justify;
+}
+.as3{
+     margin: 20px;
+     position: relative;
+     top: 25px;
+}
+.as4{
+    margin-left: 320px;
+    position: relative;
+    top:-10px;   
+}
+.mn img{
+    width: 100%;
+    height: 100vh;
+    margin-top: 30px;
+}
+.mn{
+    width: 100%;
+    height: 100vh; 
+    display: flex;
+    justify-content: space-evenly;
+}
+      .us{
+        width: 100%;
+        height: 125vh;
+        background-image: url('./../../image/registration.jpg');
+        background-size: 100% 110vh ;
+        background-repeat: no-repeat;
+        opacity: 1;
+        display: flex;
+        margin-top: 80px;
+        justify-content: space-around;
+      }
+      .se1{
+        width: 40%;
+        height: 60vh;
+        margin-top: 100px;
+      }
+    .se1 h1{
+      font-size: 35px;
+      color: white;
+      font-family: Arial Black;
+
+    }
+    .se1 p{
+      font-size: 25px;
+      color: white;
+      line-height: 40px;
+    }
+      .se2{
+        width: 40%;
+        height: 80vh;
+        margin-top: 90px;
+      background-color: white;
+     
+    }
+      .se2 form{
+        height: 70vh;
+        background-color: rgb(252, 83, 53);
+          text-align: center;
+      }
+      .se2 h1{
+        height: 10vh;
+        font-size: 36px;
+        text-align: center;
+      }
+      .se2 input , .se2 select{
+        width: 60%;
+        height: 7vh;
+        font-size: 25px;
+        text-align: center;
+        border-radius: 10px;
+       border:none;
+       margin-top: 38px;
+      }
+      .kaal{
+        width: 100%;
+        height: 70vh;
+        display: flex;
+        justify-content: space-evenly;
+      }
+      .kal{
+        width: 30%;
+        height: 100%;
+      }
+    .sup1, .sup2{
+        flex-direction: column !important;
+        width: 47%;
+        height: inherit;
+    }
+    .sup{
+        width: 100%;
+       
+    }
+
+@media only screen and (max-width:2128px){
+    .imd h1 {
+    font-size: 70px;
+    
+    }
+    .imd h3{
+        font-size: 70px;
+    }
+    .butt button{
+            margin-left: 300px;
+    }
+}
+  @media only screen and (max-width:1000px) {
+    .sup {
+        width: 100%;
+        height: 120vh;
+        align-items: center;
+        flex-direction: column;
+    }
+    
+    .cup{
+         width: 100%;
+        height: 210vh;
+        display: flex;
+        justify-content: space-around;
+    }
+    .cup1, .cup2{
+        flex-direction: column !important;
+        height: inherit;
+    }
+    .cup{
+        width: 100%;
+        margin-bottom: 10px;
+    } 
+    .imd h1{
+            margin-top: 220px;
+    margin-left: 200px;
+    } 
+    .imd h3{
+        font-size: 40px;
+            margin-left: 200px;
+    }
+     .butt button{
+            margin-left: 200px;
+    }
+
+
+}
+@media only screen and (max-width:636px) {
+    .cup{
+        flex-direction: column;
+    }
+    .cup1, .cup2{
+        width: 100%;
+    }
+   .cup2 p{
+        line-height: 30px;
+    }
+        .sup{
+        flex-direction: column;
+    }
+    .sup1, .sup2{
+        width: 100%;
+    }
+   .sup2 p{
+        line-height: 30px;
+    }
+    .imd h1{
+            margin-top: 220px;
+            margin-left: 130px
+        
+    } 
+    .imd h3{
+        font-size: 40px;
+        margin-left: 120px;
+    }
+     .butt button{
+            margin-left: 120px;
+    }
+}
